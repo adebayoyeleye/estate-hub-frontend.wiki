@@ -7,10 +7,18 @@ We have decided to use a microservices architecture for our app, as it allows us
 
 Our back-end will consist of several microservices, including:
 
-* User Management Service: This service will handle user registration, authentication, and authorization.
-* Property Management Service: This service will manage all aspects related to properties, including adding, editing, and deleting properties.
-* Payment Management Service: This service will handle payment processing and management for the app.
-* Communication Management Service: This service will manage all aspects related to communication, including email notifications, WhatsApp, and Telegram integrations.
+* **User Service**: This service will be responsible for user-related functionalities like user registration, user authentication, user authorization, and profile management.
+
+* **Property Management Service**: This service will handle all operations related to properties, including adding, editing, and removing properties, as well as property details and statuses.
+
+* **Estate/Home Association Management Service**: This service will handle the management of estate/home associations, such as adding, editing, or removing members, and assigning roles and permissions.
+
+* **Payments Collection and Monitoring Service**: This service will be responsible for generating invoices, processing payments, and monitoring payment status. It may also send reminders to members who haven't paid their dues.
+
+* **Communication Service**: This service will integrate with communication channels such as WhatsApp, Telegram, and email. It will enable sending and receiving messages and might handle in-app notifications as well.
+
+* **Security Service**: This service will handle issuing and validating security passes for residents and visitors.
+
 Each microservice will have its own database to store data specific to that service. We will use a RESTful API to communicate between microservices and between the front-end and back-end.
 
 ## Development Process
