@@ -1,24 +1,26 @@
 ## Architecture and Design
 ## Overview
-The Real Estate Management App is a web-based application designed to simplify the management of real estate properties, including estate/home association management, property management, and tenant management. The application is built using Java SpringBoot microservices for the backend and React for the frontend. Firebase is used for data storage and authentication.
+The Estate Hub is a web-based application designed to streamline real estate and home association management. The application is being developed using a microservices architecture with Java Spring Boot on the backend, and React on the frontend. MongoDB is utilized for data storage, and user authentication is handled by the standalone user-service microservice.
 
 ## Backend Architecture
-The backend architecture is built using Java SpringBoot microservices. Each microservice is designed to perform a specific task and communicate with other microservices using REST APIs. The microservices are deployed using Docker containers and managed using Kubernetes. The backend is hosted on a cloud platform for scalability and reliability.
+The backend of the Estate Hub is constructed using a microservices architecture with Spring Boot, providing scalability and loose coupling of services. Each service is dedicated to a specific task, and communication between these services is achieved through REST APIs. We plan to leverage Docker for service containerization and Kubernetes for orchestration in production. The services will be deployed on a scalable cloud platform for robustness and reliability.
 
 ## Frontend Architecture
-The frontend is built using React, a popular JavaScript library for building user interfaces. The frontend communicates with the backend using REST APIs to retrieve and update data. The frontend is designed using reusable components for scalability and easy maintenance.
+The frontend of Estate Hub is being built with React, a popular JavaScript library for creating dynamic user interfaces. It communicates with the backend services using REST APIs. To promote code reusability and ease of maintenance, we're designing the frontend with reusable components in mind.
 
 ## Data Storage
-Firebase is used for data storage, providing real-time data synchronization and offline access. Firebase also provides user authentication and authorization, ensuring secure access to the application.
+MongoDB, a powerful NoSQL database, is used for data storage. It provides flexibility in handling various data types, real-time capabilities, and horizontal scalability. 
 
-## Security
-The application is designed with security in mind, using Firebase for user authentication and authorization. The backend uses Spring Security for securing REST APIs and protecting against common web vulnerabilities such as cross-site scripting (XSS) and cross-site request forgery (CSRF).
+## User Authentication
+A dedicated user-service handles user authentication and authorization. This Spring Boot microservice integrates with MongoDB to store user credentials and manages access control to protect user data.
 
 ## Communication Integration
-The Real Estate Management App is integrated with popular communication channels such as WhatsApp, Telegram, and email, providing seamless communication between landlords, tenants, and property managers. The app also provides in-app notifications for important updates and alerts.
+To enhance communication between landlords, tenants, and property managers, Estate Hub plans to integrate popular communication channels such as WhatsApp, Telegram, and email. The app will also feature in-app notifications for updates and alerts.
 
 ## Deployment
-The Real Estate Management App is deployed using Docker containers and managed using Kubernetes. The backend is hosted on a cloud platform for scalability and reliability. The frontend is hosted on a separate server, ensuring high performance and scalability.
+For seamless and scalable deployment, we will containerize our microservices using Docker and manage them using Kubernetes. Both frontend and backend services will be hosted on a scalable cloud platform to ensure high availability and performance.
 
 ## Conclusion
-The Real Estate Management App is designed with a scalable and secure architecture, using the latest technologies for data storage, authentication, and communication. The application is designed to simplify real estate management, providing a seamless experience for landlords, tenants, and property managers.
+Estate Hub combines modern technology solutions to create an intuitive platform for real estate and home association management. With its scalable architecture and secure design, it aims to deliver a seamless experience for all stakeholders.
+
+This updated architecture and design document reflect the current plans for the Estate Hub application. As the project evolves, the document should be updated accordingly.
